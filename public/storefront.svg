@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Illustration of a pharmacy storefront">
+<rect width="600" height="440" fill="#d8eee2"/><rect y="385" width="600" height="55" fill="#9fb8ac"/>
+<rect x="60" y="80" width="480" height="305" fill="#fff"/><rect x="45" y="60" width="510" height="75" rx="6" fill="#0b5d45"/>
+<text x="330" y="110" font-family="sans-serif" font-size="36" font-weight="700" fill="#fff" text-anchor="middle">PHARMACY</text>
+<path d="M95 79h18v10h10v18h-10v10H95v-10H85V89h10z" fill="#fff"/>
+<path d="M60 135h480v30q-30 25-60 0q-30 25-60 0q-30 25-60 0q-30 25-60 0q-30 25-60 0q-30 25-60 0q-30 25-60 0q-30 25-60 0z" fill="#12855f"/>
+<rect x="90" y="200" width="270" height="150" fill="#bfe0ee"/><path d="M90 250h270M90 300h270" stroke="#5b7f70" stroke-width="5"/>
+<g fill="#c8372d"><rect x="110" y="218" width="26" height="30" rx="4"/><rect x="220" y="266" width="24" height="32" rx="4"/><rect x="310" y="220" width="30" height="28" rx="4"/></g>
+<g fill="#12855f"><rect x="150" y="212" width="20" height="36" rx="6"/><rect x="265" y="222" width="34" height="26" rx="4"/><rect x="125" y="270" width="36" height="28" rx="4"/><rect x="290" y="310" width="22" height="38" rx="6"/></g>
+<g fill="#e5a52a"><rect x="190" y="225" width="22" height="23" rx="4"/><rect x="175" y="312" width="42" height="36" rx="4"/><rect x="320" y="268" width="22" height="30" rx="4"/></g>
+<rect x="395" y="200" width="115" height="185" fill="#bfe0ee" stroke="#0b5d45" stroke-width="8"/><circle cx="490" cy="295" r="6" fill="#0b5d45"/>
+</svg>
