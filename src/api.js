@@ -14,4 +14,5 @@ export async function api(path) {
 export const PublicAPI = {
   list: (q) => api(`/pharmacies/public${q ? `?q=${encodeURIComponent(q)}` : ''}`),
   bySlug: (slug) => api(`/pharmacies/public/${encodeURIComponent(slug)}`),
+  byDomain: (host) => api(`/pharmacies/public/by-domain?host=${encodeURIComponent(host)}`),
 }
